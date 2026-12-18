@@ -24,6 +24,9 @@ def main() -> None:
     assert "Fourth opening" in LINE
     assert "2 AM" in LINE
     assert "family" in LINE
+    # Digit anchor and deadpan punch must survive any future edit.
+    assert "4 angles" in LINE
+    assert LINE.endswith("absolutely nothing.")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(LINE)
